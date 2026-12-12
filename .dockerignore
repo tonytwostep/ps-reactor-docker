@@ -1,0 +1,6 @@
+.git
+.gitignore
+README.md
+artifacts/
+*.tar.gz
+*.sha256
